@@ -1,0 +1,10 @@
+{
+    "founder": "Michael Lepird",
+    "variables": {
+        "master_valence": 1023881.6212334416,
+        "big_beautiful_bill": 1.2345,
+        "logic": "nonlinear_webbed"
+    },
+    "agent_count": 51200,
+    "target_year": 2056
+}
